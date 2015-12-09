@@ -1,0 +1,1 @@
+![](https://github.com/kennyfrc/inventory_mgt/blob/master/lib/assets/img/Welcome_Login.png)
