@@ -5,7 +5,7 @@
 ![](https://github.com/kennyfrc/inventory_mgt/blob/master/lib/assets/img/Dashboard_Main.png)
 ![](https://github.com/kennyfrc/inventory_mgt/blob/master/lib/assets/img/Dashboard_Main_InvestigateInventory.png)
 ![](https://github.com/kennyfrc/inventory_mgt/blob/master/lib/assets/img/Inventory.png)
-![](https://github.com/kennyfrc/inventory_mgt/blob/master/lib/assets/img/Inventory_new.png)
+![](https://github.com/kennyfrc/inventory_mgt/blob/master/lib/assets/img/Inventory_New.png)
 ![](https://github.com/kennyfrc/inventory_mgt/blob/master/lib/assets/img/Inventory_CSV1.png)
 ![](https://github.com/kennyfrc/inventory_mgt/blob/master/lib/assets/img/Inventory_CSV2.png)
 ![](https://github.com/kennyfrc/inventory_mgt/blob/master/lib/assets/img/Relationships.png)
